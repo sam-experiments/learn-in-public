@@ -2,7 +2,7 @@
 
 Je partage ici ce que j'étudie, jour après jour.
 
-👉 **[Mois en cours : décembre 2026](journal/2026-12.md)**
+👉 **[Mois en cours : janvier 2027](journal/2027-01.md)**
 
 ## Pourquoi ?
 
